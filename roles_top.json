@@ -1453,12 +1453,12 @@
  },
  {
   "company": "Tesla",
-  "title": "Internship, Software Integration Engineer, Battery Management Systems (Winter/Spring 2027)",
+  "title": "Internship, Software Integration Engineer, High Voltage Systems (Winter/Spring 2027)",
   "location": "Palo Alto, CA",
   "date_added": "2026-10-15",
   "posting_date": "",
   "application_link": "https://www.tesla.com/careers/search/job/282241",
-  "description": "Internship, Software Integration Engineer, Battery Management Systems (Winter/Spring 2027)\n\nLocation: Palo Alto, CA\nReq. ID: 282241\nJob Type: Intern/Apprentice\n\nWhat to Expect\n\nThis position is expected to begin January 2027 and continue through April 2027. Full-time, onsite, minimum 12 weeks.\n\nGraduation requirement: graduation date between May 2027 - May 2028\n\nDegree: Currently pursuing a degree in Mechatronics, Electrical, Computer Engineering, or a related field of study\n\nWork authorization: the posting's International Students paragraph addresses CPT work authorization only.\n\nSecurity: no clearance-related language appears in the posting.",
+  "description": "Internship, Software Integration Engineer, High Voltage Systems (Winter/Spring 2027)\n\nLocation: Palo Alto, CA\nReq. ID: 282241\nJob Type: Intern/Apprentice\n\nWhat to Expect\n\nThis position is expected to begin January 2027 and continue through April 2027. Full-time, onsite, minimum 12 weeks.\n\nGraduation requirement: graduation date between May 2027 - May 2028\n\nDegree: Currently pursuing a degree in Mechatronics, Electrical, Computer Engineering, or a related field of study\n\nWork authorization: the posting's International Students paragraph addresses CPT work authorization only.\n\nSecurity: no clearance-related language appears in the posting.",
   "degree": "Neutral",
   "source": "google_discovery_2026-10-15"
  },
@@ -2891,5 +2891,27 @@
   "description": "Internship, Validation Engineer, Crash Safety (Winter/Spring 2027) \u2014 Tesla, Palo Alto, CA (Intern/Apprentice, Req. ID 285777). What to Expect: This position is expected to start around January 2027 and continue through the entire Spring term (ending approximately May 2027 or later, if available). We ask for a minimum of 12 weeks, full-time (40 hours/week) and on-site, for most internships. About the Team: Crash Safety Software team \u2014 develop simulation and test infrastructure to validate embedded controllers (airbag controller functionality) via Software in the Loop / Hardware in the Loop. What You\u2019ll Bring: Currently pursuing a degree in Mechatronics, Electrical Engineering, Computer Engineering, Systems Engineering, or a related field of study with a graduation date between May 2027 \u2013 May 2028. International Students: If your work authorization is through CPT, please consult your school on your ability to work 40 hours per week before applying. Compensation: Expected $36.06 - $58.59 + benefits. Tesla participates in the E-Verify Program. Tesla is an Equal Opportunity employer. (Description summarized from the live Tesla posting; season and degree facts verified verbatim in the live browser 2026-11-27.)",
   "degree": "Neutral",
   "source": "google_discovery_2026-11-27"
+ },
+ {
+  "company": "Tesla",
+  "title": "Internship, Systems Integration Engineer, Thermal Systems (Winter/Spring 2027)",
+  "location": "Palo Alto, CA",
+  "date_added": "2026-11-29",
+  "posting_date": "",
+  "application_link": "https://www.tesla.com/en_PR/careers/search/job/internship-systems-integration-engineer-thermal-systems-winter-spring-2027-285779",
+  "description": "Internship, Systems Integration Engineer, Thermal Systems (Winter/Spring 2027)\n\nLocation: Palo Alto, CA\nReq. ID: 285779\nJob Type: Intern/Apprentice\n\nWhat to Expect\n\nThis position is expected to start around January 2027 and continue through the entire Spring term (ending approximately May 2027 or later, if available). Minimum 12 weeks, full-time (40 hours/week), on-site.\n\nGraduation requirement: graduation date between May 2027 - May 2028\n\nDegree: Currently pursuing a degree in Mechatronics, Electrical Engineering, Computer Engineering, Systems Engineering, or a related field of study\n\nWork authorization: the posting's International Students paragraph addresses CPT work authorization only.\n\nSecurity: no clearance-related language appears in the posting.",
+  "degree": "Neutral",
+  "source": "google_discovery_2026-11-29"
+ },
+ {
+  "company": "Tesla",
+  "title": "Internship, Site Reliability Engineer, Infrastructure Engineering (Winter/Spring 2027)",
+  "location": "Fremont, CA; Palo Alto, CA; Austin, TX",
+  "date_added": "2026-11-29",
+  "posting_date": "",
+  "application_link": "https://www.tesla.com/careers/search/job/281482",
+  "description": "Internship, Site Reliability Engineer, Infrastructure Engineering (Winter/Spring 2027)\n\nLocations: Fremont, CA; Palo Alto, CA; Austin, TX\nReq. ID: 281482\nJob Type: Intern/Apprentice\n\nWhat to Expect\n\nThis position is expected to start around January 2027 and continue through the Winter/Spring term (ending approximately May 2027) or continuing into Summer 2027 if available and there is an opportunity to do so. Minimum 12 weeks, full-time and on-site.\n\nGraduation requirement: graduation date between 2027\u20132028\n\nDegree: Currently pursuing a degree in Computer Science, Information Technology, or a related field\n\nWork authorization: the posting's International Students paragraph addresses CPT work authorization only.\n\nSecurity: no clearance-related language appears in the posting.",
+  "degree": "Neutral",
+  "source": "google_discovery_2026-11-29"
  }
 ]
