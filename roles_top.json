@@ -2913,5 +2913,16 @@
   "description": "State Street - Software Engineer Internship - Full-time (Jan - June 2027), Quincy, MA, req R-801732. Verified live on the employer's Workday posting 2026-12-01; employer Posted Today 2026-12-01, applications close December 31, 2026. Full-time internship January-June 2027 in Global Technology Services: develop Terraform modules and Python automation for cloud provisioning and deployment, build reusable CI/CD templates and automation patterns, build policy-as-code controls using Open Policy Agent (OPA), build database migration and deployment patterns using Flyway, develop scripts, APIs, utilities and automation for software engineering workflows, experiment with GitHub Copilot, Devin and other AI engineering capabilities. Distinct req from delivered siblings R-801238/R-801241 (same Jan-June 2027 window, different title and team focus - cloud automation/DevOps vs backend services / IAM). Salary range $41,600-$65,000 annual. Degree: undergraduate or graduate students pursuing degrees in Computer Science, Software Engineering, or related technical disciplines, interested in converting to a full-time role post-graduation. The posting text does not mention immigration or visa sponsorship, and contains no clearance-related language.",
   "degree": "Bachelor's or Master's",
   "source": "hourly_board_2026-12-01"
+ },
+ {
+  "company": "Verkada",
+  "title": "Embedded Software Engineer - University Graduate 2027",
+  "location": "San Mateo, CA",
+  "date_added": "2026-12-01",
+  "posting_date": "2026-12-01",
+  "application_link": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
+  "description": "Verkada Embedded Software Engineer - University Graduate 2027, San Mateo, CA (on-site at HQ five days per week). Full-time new-graduate embedded role for students graduating in Summer of 2027 or earlier; designs, develops, tests, deploys and maintains embedded and server-side software for Verkada's device fleet (C, C++, Go, Python, Embedded Linux, Yocto). Pay range $120,000-$140,000. Degree: BS/MS in Computer Science or similar technical field. Sponsorship offered for this role. No clearance-related language.",
+  "degree": "BS/MS",
+  "source": "hourly_board_2026-12-01"
  }
 ]
