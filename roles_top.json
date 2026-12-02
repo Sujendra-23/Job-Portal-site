@@ -979,17 +979,6 @@
   "source": "hourly_board_2026-10-13"
  },
  {
-  "company": "DRW",
-  "title": "Software Developer",
-  "location": "Chicago, IL",
-  "date_added": "2026-10-13",
-  "posting_date": "",
-  "application_link": "https://www.drw.com/work-at-drw/listings/software-developer-3463408",
-  "description": "DRW full-time new-grad Software Developer (Chicago, Department: Campus). For graduates Dec 2026\u2013Jun 2027 (May 2027 fits); targeted start Summer 2027. Degree: Bachelor's, Master's, or PhD in Computer Science, Physics, Mathematics, or related engineering discipline. Sponsorship not stated in posting text. No clearance-related language.",
-  "degree": "",
-  "source": "google_discovery_2026-10-13"
- },
- {
   "company": "TikTok",
   "title": "Machine Learning Engineer Graduate (E-Commerce) - 2027 Start",
   "location": "Seattle, WA",
@@ -2924,5 +2913,16 @@
   "description": "Verkada Embedded Software Engineer - University Graduate 2027, San Mateo, CA (on-site at HQ five days per week). Full-time new-graduate embedded role for students graduating in Summer of 2027 or earlier; designs, develops, tests, deploys and maintains embedded and server-side software for Verkada's device fleet (C, C++, Go, Python, Embedded Linux, Yocto). Pay range $120,000-$140,000. Degree: BS/MS in Computer Science or similar technical field. Sponsorship offered for this role. No clearance-related language.",
   "degree": "BS/MS",
   "source": "hourly_board_2026-12-01"
+ },
+ {
+  "company": "ASML",
+  "title": "Software Design Engineer",
+  "location": "Wilton, CT",
+  "date_added": "2026-12-01",
+  "posting_date": "",
+  "application_link": "https://www.asml.com/en/careers/find-your-job/software-design-engineer-j00357114",
+  "description": "ASML - Software Design Engineer, Wilton, CT, req J-00357114. Verified live on the employer's posting 2026-12-01 (full description read); 0-1 year experience band, 'Recent graduates and experienced candidates are encouraged to apply.' Develop, maintain, and support Test Infrastructure (Testbench) software operations and engineering tools for software integration, system integration, qualification, and factory operations; motion control and mechatronics development support; automation, troubleshooting, root-cause analysis, and configuration management; C, C++, Python; Git, Jira. On-site in Wilton, CT. Salary range $81,750-$149,875. Degree: Bachelor's or Master's in Computer Science, Software Engineering, Electrical Engineering, Mechatronics Engineering, Computer Engineering, or related technical discipline. The posting text does not mention immigration or visa sponsorship, and contains no clearance-related language. No posting date is shown on ASML pages.",
+  "degree": "BS/MS",
+  "source": "browser_rotation"
  }
 ]
