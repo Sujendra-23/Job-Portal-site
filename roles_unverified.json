@@ -815,5 +815,18 @@
   "description": "Jobright row (posted Nov 20) for an entry-level Embedded Software Engineer in Mossville, IL. The Jobright job page sits behind a Cloudflare human-verification check that did not clear in the live browser, so the posting text (degree, sponsorship, clearance) could not be read. The (1121223) number is the staffing firm's own req format (sibling DSN roles carry the same parenthetical numbering, e.g. (1109691), (1111023)); a search of Caterpillar's own board (careers.caterpillar.com) for 1121223 returned zero results and no 'Embedded Software Engineer - Entry Level' posting in Mossville, so this is a Diversified Services Network (dsnworldwide.com) staffing listing, not a Caterpillar direct posting. DSN's own posting for req 1121223 could not be located.",
   "verification_blocker": "Jobright page Cloudflare human-verification wall; employer (DSN) posting for req 1121223 not locatable",
   "source": "hourly_board_2026-11-20"
+ },
+ {
+  "company": "WEX",
+  "title": "Software Engineer Intern - Data, AI, and Risk Technology",
+  "location": "USA \u00b7 Remote (per Hyr/Dice)",
+  "posting_date": "",
+  "date_added": "2026-12-04",
+  "application_link": "https://gethyr.app/jobs/software-engineer-intern-data-ai-and-risk-technology-at-dice/sTsslH5KLvJR",
+  "source": "hyr_2026-12-04",
+  "status": "lead_unverified",
+  "description": "Hyr listing (via Dice cross-post) for a WEX Software Engineer Intern on the Data, AI, and Risk Technology team, US remote. The Dice excerpt carried by Hyr covers responsibilities only - no internship season/dates and no degree requirement. WEX is the employer; Dice is only the cross-posting board.",
+  "verification_blocker": "Employer posting not locatable on WEX's public Workday board: CXS searches on wexinc.wd5.myworkdayjobs.com for \"Intern\" and \"Software Engineer Intern\" return no US software-engineering intern posting, and the Hyr/Dice excerpt contains no season or degree text - Spring/Winter 2027 season fit and the strict degree rule are unverifiable.",
+  "note": "Added by the Hyr first pass 2026-12-04. If WEX posts its 2027 intern cohort on Workday later, verify season + degree there."
  }
 ]
