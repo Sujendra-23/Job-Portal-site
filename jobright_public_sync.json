@@ -1,24 +1,24 @@
 {
   "status": "success",
-  "last_success": "2026-12-05T18:09:57.250934+00:00",
+  "last_success": "2026-12-05T18:59:42.595548+00:00",
   "source_type": "Jobright public GitHub lists",
   "sources": [
     "https://github.com/jobright-ai/2026-Software-Engineer-New-Grad",
     "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
   ],
-  "inspected": 822,
-  "matched": 151,
-  "added": 0,
+  "inspected": 825,
+  "matched": 152,
+  "added": 1,
   "updated": 120,
   "duplicates": 31,
   "rejected": {
-    "unrelated": 261,
-    "unconfirmed_early_career": 237,
+    "seniority": 12,
+    "unrelated": 264,
+    "unconfirmed_early_career": 238,
     "outside_us": 92,
     "wrong_year": 3,
-    "wrong_term": 49,
-    "seniority": 12,
+    "wrong_term": 47,
     "restricted_title": 17
   },
-  "visible_public_leads": 290
+  "visible_public_leads": 291
 }
