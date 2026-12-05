@@ -841,18 +841,5 @@
   "description": "Hyr listing for a Junior Software Engineer at SkillBench (fully remote, US, full-time, entry level). Hyr detail (via Jobfound) truncates the description mid-sentence with no requirements visible.",
   "verification_blocker": "Employer posting not resolvable: SkillBench has no public ATS board; skillbench.com/work/ is a JS shell listing only the Staff Backend Engineer role; the Hyr Apply flow requires Hyr sign-in and exposes no employer URL. Degree, experience and sponsorship are unverifiable.",
   "note": "AGI Hunt 2026-12-05 notes SkillBench 'is hiring 3 engineers, including one junior role' \u2014 the role appears current. If SkillBench posts the junior role on its own site, verify degree + experience there."
- },
- {
-  "company": "Keysight",
-  "title": "R&D Software Engineering Intern",
-  "location": "USA",
-  "posting_date": "",
-  "date_added": "2026-12-05",
-  "application_link": "https://gethyr.app/jobs/r-d-software-engineering-intern-at-keysight/24Wz8epdlNWn",
-  "source": "hyr_2026-12-05",
-  "status": "lead_unverified",
-  "description": "Hyr listing for an R&D Software Engineering Intern at Keysight, USA. Hyr detail (via Jobfound) truncates after the company blurb with no requirements visible.",
-  "verification_blocker": "Employer posting not uniquely resolvable: Keysight has multiple R&D intern postings under this title template and its board (jobs.keysight.com, Phenom) is JS-rendered with no script-readable req ID; the Hyr Apply flow requires Hyr sign-in and exposes no employer URL. Season, degree and sponsorship are unverifiable from the Hyr page.",
-  "note": "Pattern evidence (not a verdict): every live Keysight R&D intern posting found states visa sponsorship is not available, and the ledger already holds this family as excluded_no_sponsorship (2026-10-15) and excluded_recency. The closest recent match, the SystemVue R&D SWE Intern (published 2026-12-03), states a Bachelor's-only degree and explicit no-sponsorship. Verify the exact req on Keysight's board before acting."
  }
 ]
