@@ -2924,5 +2924,16 @@
   "description": "ASML - Software Design Engineer, Wilton, CT, req J-00357114. Verified live on the employer's posting 2026-12-01 (full description read); 0-1 year experience band, 'Recent graduates and experienced candidates are encouraged to apply.' Develop, maintain, and support Test Infrastructure (Testbench) software operations and engineering tools for software integration, system integration, qualification, and factory operations; motion control and mechatronics development support; automation, troubleshooting, root-cause analysis, and configuration management; C, C++, Python; Git, Jira. On-site in Wilton, CT. Salary range $81,750-$149,875. Degree: Bachelor's or Master's in Computer Science, Software Engineering, Electrical Engineering, Mechatronics Engineering, Computer Engineering, or related technical discipline. The posting text does not mention immigration or visa sponsorship, and contains no clearance-related language. No posting date is shown on ASML pages.",
   "degree": "BS/MS",
   "source": "browser_rotation"
+ },
+ {
+  "company": "Goldman Sachs",
+  "title": "Legal Engineering Associate",
+  "location": "Dallas, TX",
+  "date_added": "2026-12-05",
+  "posting_date": "2026-11-10",
+  "application_link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/188640",
+  "description": "Goldman Sachs - Legal Engineering Associate, Dallas, TX, JobID 188640. Verified live on the employer's Oracle HCM posting 2026-12-05 20:03 PST (APPLY NOW shown; posting date 11/10/2026). Core Engineering / Software Engineering: designs, builds and operates user-facing, workflow, data and AI-enabled platforms for legal professionals; full-stack applications, APIs, workflows and data-processing services; TypeScript, React, Python, Java; AI-assisted tools incl. Devin, GitHub Copilot and Claude Code. Job Category 'Associate'; framed as 'Analyst or Associate Software Engineer' across the full software development lifecycle; no experience minimum stated. Degree: Bachelor's or Master's in CS, Computer Engineering, Software Engineering, Mathematics, Statistics, Engineering or a closely related technical field. The posting text does not mention immigration or visa sponsorship, and contains no clearance-related language.",
+  "degree": "BS/MS",
+  "source": "google_discovery_2026-12-05"
  }
 ]
