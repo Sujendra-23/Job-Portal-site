@@ -2935,5 +2935,27 @@
   "description": "Goldman Sachs - Legal Engineering Associate, Dallas, TX, JobID 188640. Verified live on the employer's Oracle HCM posting 2026-12-05 20:03 PST (APPLY NOW shown; posting date 11/10/2026). Core Engineering / Software Engineering: designs, builds and operates user-facing, workflow, data and AI-enabled platforms for legal professionals; full-stack applications, APIs, workflows and data-processing services; TypeScript, React, Python, Java; AI-assisted tools incl. Devin, GitHub Copilot and Claude Code. Job Category 'Associate'; framed as 'Analyst or Associate Software Engineer' across the full software development lifecycle; no experience minimum stated. Degree: Bachelor's or Master's in CS, Computer Engineering, Software Engineering, Mathematics, Statistics, Engineering or a closely related technical field. The posting text does not mention immigration or visa sponsorship, and contains no clearance-related language.",
   "degree": "BS/MS",
   "source": "google_discovery_2026-12-05"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "Applied AI Engineer, Hardware Infrastructure - New College Grad 2027",
+  "location": "US, CA, Santa Clara",
+  "date_added": "2026-12-06",
+  "posting_date": "",
+  "application_link": "https://jobs.nvidia.com/careers?query=JR2030766",
+  "description": "Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 at NVIDIA, Santa Clara, CA (req JR2030766), verified live on NVIDIA's own careers board 2026-12-06. Degree requirement: \"A Bachelor's degree or higher in Computer Science, Computer Engineering, AI, or a related field (or equivalent experience).\" Provided under the user's 2026-12-06 instruction to also include 'Bachelor's degree or higher' postings. The posting text does not mention immigration or visa sponsorship, and contains no clearance-related language. No posting date is shown on the employer page.",
+  "degree": "Bachelor's or higher",
+  "source": "main_agent_orhigher_2026-12-06"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "C++ Software Engineer, Chip Design Tools - New College Grad 2027",
+  "location": "US, CA, Santa Clara",
+  "date_added": "2026-12-06",
+  "posting_date": "",
+  "application_link": "https://jobs.nvidia.com/careers?query=JR2027661",
+  "description": "C++ Software Engineer, Chip Design Tools - New College Grad 2027 at NVIDIA, Santa Clara, CA (req JR2027661), verified live on NVIDIA's own careers board 2026-12-06. Degree requirement: \"Bachelor's degree or higher (or equivalent experience).\" Provided under the user's 2026-12-06 instruction to also include 'Bachelor's degree or higher' postings. The posting text does not mention immigration or visa sponsorship, and contains no clearance-related language. No posting date is shown on the employer page.",
+  "degree": "Bachelor's or higher",
+  "source": "main_agent_orhigher_2026-12-06"
  }
 ]
