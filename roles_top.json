@@ -3133,5 +3133,16 @@
   "description": "Motorola Solutions - Entry level software engineer, Schaumburg, IL. Verified live on the employer's Workday posting 2026-12-08 (req R70668, Position Type: New Grad, posted 2026-12-08). Critical Communications Networks group: design, develop, unit test and integrate software for telecommunication infrastructure; application software in C/C++ as part of a DevOps team (ESXi, KVM, RHEL), embedded real-time applications, network protocols (TCP/IP, TLS, UDP). Target base salary $76,900-$85,300. Degree: Bachelor's degree or Master's degree in Computer Science, Computer Engineering, or a related technical discipline is required. Work authorization clause in posting: Must be a US Citizen or permanent resident or have a Master's degree and work authorization (F1 Visa on CPT accepted only for masters-level students). The posting contains no clearance-related language.",
   "degree": "Bachelor's or Master's",
   "source": "hourly_board_2026-12-08"
+ },
+ {
+  "company": "NewsBreak",
+  "title": "Data Infra Engineer, New Grad",
+  "location": "Mountain View, CA",
+  "date_added": "2026-12-08",
+  "posting_date": "2026-12-08",
+  "application_link": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006",
+  "description": "NewsBreak - Data Infra Engineer, New Grad, Mountain View, California, United States. Verified live on the employer's Greenhouse posting 2026-12-08 (job 4735080006, first published 2026-12-08). Data infrastructure engineering: data structures, algorithms, database fundamentals; Python/Java/Scala and strong SQL; databases/data processing via coursework, research, internships, or projects. Preferred: data engineering technologies, distributed data processing frameworks, cloud platforms. US base pay $135,000-$155,000. Degree: BS or MS in Computer Science, Computer Engineering, or a related field, completed by the start date (recent or upcoming graduates). Sponsorship not stated in posting text; the posting does not mention immigration or visa sponsorship, and contains no clearance-related language.",
+  "degree": "BS or MS",
+  "source": "hourly_board_2026-12-08"
  }
 ]
