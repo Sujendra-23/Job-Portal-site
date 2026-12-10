@@ -3155,5 +3155,16 @@
   "description": "Persona AI - Engineer I, Software Infrastructure, Houston, TX, United States. Verified live on the employer's Ashby posting 2026-12-09 (published 2026-12-08). Early-career software infrastructure role covering build infrastructure, DevOps, and software release for humanoid robot software: build systems, CI/CD pipelines, developer tools, cloud/on-premise compute, testing/release automation. Requirements: 0-2 years of experience including internships, co-ops, research, or project teams; Python/Bash/Go, Linux, Git, CI/CD, Docker, major cloud platform. Degree: Bachelor's degree or higher in Computer Science, Computer Engineering, or a related field. Sponsorship not stated in posting text; the posting does not mention immigration or visa sponsorship, and contains no clearance-related language.",
   "degree": "Bachelor's or higher",
   "source": "portal_sweep_2026-12-09"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Development Engineer, Robotics Manipulation and Automation - 2027",
+  "location": "North Reading, MA, USA",
+  "date_added": "2026-12-10",
+  "posting_date": "",
+  "application_link": "https://www.amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027",
+  "description": "Software Development Engineer, Robotics Manipulation and Automation - 2027 at Amazon Robotics (Job ID 10625889), verified live on amazon.jobs 2026-12-10. Build software controlling robotic manipulators, end effectors, sensors and motors; perception, motion planning and grasping; packaging automation; embedded/real-time software; simulation and data pipelines. North Reading, MA base pay $129,000/year. Degree requirement: \"Currently has, or is in the process of obtaining, a Bachelor's degree or above in Computer Science, Computer Engineering, Data Science, Information Systems, or related STEM fields.\" The posting text does not mention immigration or visa sponsorship, and contains no clearance-related language. No posting date is shown on the employer page; tracker first seen 2026-12-10.",
+  "degree": "Bachelor's or above",
+  "source": "hourly_board_2026-12-10"
  }
 ]
