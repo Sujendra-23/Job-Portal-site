@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "last_success": "2026-12-10T18:47:04.303607+00:00",
+  "last_success": "2026-12-10T18:47:45.333566+00:00",
   "source_type": "Jobright public GitHub lists",
   "sources": [
     "https://github.com/jobright-ai/2026-Software-Engineer-New-Grad",
@@ -8,8 +8,8 @@
   ],
   "inspected": 696,
   "matched": 140,
-  "added": 5,
-  "updated": 102,
+  "added": 0,
+  "updated": 107,
   "duplicates": 33,
   "rejected": {
     "unconfirmed_early_career": 153,
