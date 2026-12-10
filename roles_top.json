@@ -3144,5 +3144,16 @@
   "description": "NewsBreak - Data Infra Engineer, New Grad, Mountain View, California, United States. Verified live on the employer's Greenhouse posting 2026-12-08 (job 4735080006, first published 2026-12-08). Data infrastructure engineering: data structures, algorithms, database fundamentals; Python/Java/Scala and strong SQL; databases/data processing via coursework, research, internships, or projects. Preferred: data engineering technologies, distributed data processing frameworks, cloud platforms. US base pay $135,000-$155,000. Degree: BS or MS in Computer Science, Computer Engineering, or a related field, completed by the start date (recent or upcoming graduates). Sponsorship not stated in posting text; the posting does not mention immigration or visa sponsorship, and contains no clearance-related language.",
   "degree": "BS or MS",
   "source": "hourly_board_2026-12-08"
+ },
+ {
+  "company": "Persona AI",
+  "title": "Engineer I, Software Infrastructure",
+  "location": "Houston, TX",
+  "date_added": "2026-12-09",
+  "posting_date": "2026-12-08",
+  "application_link": "https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a",
+  "description": "Persona AI - Engineer I, Software Infrastructure, Houston, TX, United States. Verified live on the employer's Ashby posting 2026-12-09 (published 2026-12-08). Early-career software infrastructure role covering build infrastructure, DevOps, and software release for humanoid robot software: build systems, CI/CD pipelines, developer tools, cloud/on-premise compute, testing/release automation. Requirements: 0-2 years of experience including internships, co-ops, research, or project teams; Python/Bash/Go, Linux, Git, CI/CD, Docker, major cloud platform. Degree: Bachelor's degree or higher in Computer Science, Computer Engineering, or a related field. Sponsorship not stated in posting text; the posting does not mention immigration or visa sponsorship, and contains no clearance-related language.",
+  "degree": "Bachelor's or higher",
+  "source": "portal_sweep_2026-12-09"
  }
 ]
