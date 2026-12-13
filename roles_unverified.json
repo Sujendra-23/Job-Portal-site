@@ -852,5 +852,38 @@
   "description": "Zapply row 2026-12-08 (2h age): Urology R&D Software Engineering Co-op, Maple Grove, MN. Employer Eightfold page would not render description text, so co-op season, degree and sponsorship are unchecked. Note: a sibling Boston Scientific Software Engineer Intern posting verified the same day carried explicit no-sponsorship language and a Summer 2027 start - check this co-op for the same before applying.",
   "verification_blocker": "Employer Eightfold page JS-only; description text not extractable (shell egress and live-browser DNS both down this run).",
   "source": "hourly_board_2026-12-08"
+ },
+ {
+  "company": "Meta",
+  "title": "Machine Learning Engineer, ML Infrastructure (University Grad)",
+  "location": "Bellevue, WA / Menlo Park, CA / New York, NY",
+  "posting_date": "",
+  "date_added": "2026-12-12",
+  "application_link": "https://www.metacareers.com/jobsearch/?q=Machine+Learning+Engineer+ML+Infrastructure+University+Grad",
+  "description": "Seen once in Meta careers 'University Grad' search results on 2026-12-12 (Bellevue, WA / Menlo Park, CA / New York, NY) but could not be reopened or resurfaced in repeated family/location/team/full-time searches, and web search found no indexed posting or job ID. Degree, sponsorship, and clearance language are UNVERIFIED. Search the title on metacareers.com to verify whether it is live before applying.",
+  "verification_blocker": "Meta semantic/rotating search: title appeared once, posting not reopenable, no job ID captured",
+  "source": "browser_rotation"
+ },
+ {
+  "company": "Meta",
+  "title": "Data Engineer, Analytics (University Grad)",
+  "location": "Menlo Park, CA / New York, NY / Seattle, WA",
+  "posting_date": "",
+  "date_added": "2026-12-12",
+  "application_link": "https://www.metacareers.com/jobsearch/?q=Data+Engineer+Analytics+University+Grad",
+  "description": "Seen once in Meta careers 'University Grad' search results on 2026-12-12 (Menlo Park, CA / New York, NY / Seattle, WA) but could not be reopened or resurfaced in repeated family/location/team/full-time searches, and web search found no indexed posting or job ID. Degree, sponsorship, and clearance language are UNVERIFIED. Search the title on metacareers.com to verify whether it is live before applying.",
+  "verification_blocker": "Meta semantic/rotating search: title appeared once, posting not reopenable, no job ID captured",
+  "source": "browser_rotation"
+ },
+ {
+  "company": "Meta",
+  "title": "Systems Software Engineer, University Grad",
+  "location": "Menlo Park, CA / Sunnyvale, CA",
+  "posting_date": "",
+  "date_added": "2026-12-12",
+  "application_link": "https://www.metacareers.com/jobsearch/?q=Systems+Software+Engineer+University+Grad",
+  "description": "Seen once in Meta careers 'University Grad' search results on 2026-12-12 (Menlo Park, CA / Sunnyvale, CA) but could not be reopened or resurfaced in repeated family/location/team/full-time searches, and web search found no indexed posting or job ID. Degree, sponsorship, and clearance language are UNVERIFIED. Search the title on metacareers.com to verify whether it is live before applying.",
+  "verification_blocker": "Meta semantic/rotating search: title appeared once, posting not reopenable, no job ID captured",
+  "source": "browser_rotation"
  }
 ]
