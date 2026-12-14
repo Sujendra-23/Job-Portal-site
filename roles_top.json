@@ -2079,94 +2079,6 @@
   "source": "linkedin_jobs"
  },
  {
-  "company": "Google",
-  "title": "Software Engineer, Infrastructure, Search Platforms",
-  "location": "Cambridge, MA / Mountain View, CA / New York, NY",
-  "date_added": "2026-10-30",
-  "posting_date": "",
-  "application_link": "https://www.google.com/about/careers/applications/jobs/results/102986499162546886-software-engineer-infrastructure-search-platforms",
-  "description": "Software Engineer on Google's Search Platforms infrastructure team (Cambridge, Mountain View, or New York). Minimum bar: Bachelor's or equivalent plus 2 years of software development experience, or 1 year with an advanced degree. Employer posting shows no publication date.",
-  "degree": "BS/MS (advanced-degree track)",
-  "source": "main_agent_ms2yr_2026-10-30"
- },
- {
-  "company": "Google",
-  "title": "Software Engineer, Agentic AI and LLMs, Google Ads",
-  "location": "Irvine, California, United States",
-  "date_added": "2026-10-30",
-  "posting_date": "",
-  "application_link": "https://www.google.com/about/careers/applications/jobs/results/89777444013122246-software-engineer-agentic-ai-and-llms-google-ads",
-  "description": "Software Engineer building agentic AI and LLM features for Google Ads in Irvine. Minimum bar: Bachelor's or equivalent plus 2 years of software development experience (Java, Python, Go, or C++), or 1 year with an advanced degree. Employer posting shows no publication date.",
-  "degree": "BS/MS (advanced-degree track)",
-  "source": "main_agent_ms2yr_2026-10-30"
- },
- {
-  "company": "Google",
-  "title": "Software Engineer, AI/ML, Ads Quality",
-  "location": "New York, New York, United States",
-  "date_added": "2026-10-30",
-  "posting_date": "",
-  "application_link": "https://www.google.com/about/careers/applications/jobs/results/125520823275397830-software-engineer-aiml-ads-quality",
-  "description": "Software Engineer, AI/ML, on the Ads Quality team in New York. Minimum bar: Bachelor's or equivalent plus 2 years of software development experience, or 1 year with an advanced degree. Employer posting shows no publication date.",
-  "degree": "BS/MS (advanced-degree track)",
-  "source": "main_agent_ms2yr_2026-10-30"
- },
- {
-  "company": "Google",
-  "title": "Software Engineer III, AI/ML, Google Labs",
-  "location": "Mountain View, CA / Boulder, CO",
-  "date_added": "2026-10-30",
-  "posting_date": "",
-  "application_link": "https://www.google.com/about/careers/applications/jobs/results/133763672970273478-software-engineer-iii-aiml-google-labs",
-  "description": "Software Engineer III, AI/ML, in Google Labs (Mountain View or Boulder). Minimum bar: Bachelor's or equivalent plus 2 years of software development experience, or 1 year with an advanced degree. Employer posting shows no publication date.",
-  "degree": "BS/MS (advanced-degree track)",
-  "source": "main_agent_ms2yr_2026-10-30"
- },
- {
-  "company": "Google",
-  "title": "Software Engineer, Embedded Systems/Firmware, Pixel Display",
-  "location": "Mountain View, California, United States",
-  "date_added": "2026-10-30",
-  "posting_date": "",
-  "application_link": "https://www.google.com/about/careers/applications/jobs/results/72375592934089414-software-engineer-embedded-systemsfirmware-pixel-display",
-  "description": "Software Engineer for embedded systems and firmware on the Pixel Display team in Mountain View. Minimum bar: Bachelor's or equivalent plus 2 years of software development experience, or 1 year with an advanced degree. Employer posting shows no publication date.",
-  "degree": "BS/MS (advanced-degree track)",
-  "source": "main_agent_ms2yr_2026-10-30"
- },
- {
-  "company": "Google",
-  "title": "Software Engineer, Expert Intelligence, Search",
-  "location": "Mountain View, California, United States",
-  "date_added": "2026-10-30",
-  "posting_date": "",
-  "application_link": "https://www.google.com/about/careers/applications/jobs/results/85959939641483974-software-engineer-expert-intelligence-search",
-  "description": "Software Engineer on Expert Intelligence for Google Search in Mountain View. Minimum bar: Bachelor's or equivalent plus 2 years of software development experience in C++ and Java. Employer posting shows no publication date.",
-  "degree": "BS + 2 yrs",
-  "source": "main_agent_ms2yr_2026-10-30"
- },
- {
-  "company": "Google",
-  "title": "Software Engineer",
-  "location": "Atlanta, Georgia, United States",
-  "date_added": "2026-10-30",
-  "posting_date": "",
-  "application_link": "https://www.google.com/about/careers/applications/jobs/results/80291213365650118-software-engineer",
-  "description": "Software Engineer role in Atlanta. Minimum bar: Bachelor's in a technical field plus 2 years of experience in the job offered or a software-engineering-related occupation. Employer posting shows no publication date.",
-  "degree": "BS + 2 yrs",
-  "source": "main_agent_ms2yr_2026-10-30"
- },
- {
-  "company": "Google",
-  "title": "Software Engineer III, Platforms and Devices - Play (Multiple Openings)",
-  "location": "Atlanta, Georgia, United States",
-  "date_added": "2026-10-30",
-  "posting_date": "",
-  "application_link": "https://www.google.com/about/careers/applications/jobs/results/76978659709067974-software-engineer-iii-platforms-and-devices-play-multiple-openings",
-  "description": "Software Engineer III for Platforms and Devices - Play in Atlanta (multiple openings). Minimum bar: Bachelor's in a technical field plus 2 years of experience in the job offered or a software-engineering-related occupation. Employer posting shows no publication date.",
-  "degree": "BS + 2 yrs",
-  "source": "main_agent_ms2yr_2026-10-30"
- },
- {
   "company": "Microsoft",
   "title": "Software Engineer II - WSSI",
   "location": "Austin, Texas, United States",
@@ -2594,17 +2506,6 @@
   "description": "Tesla - Internship, Software Developer, Integration Tools (Winter/Spring 2027), Palo Alto, CA, Req ID 284924. Verified live on tesla.com 2026-11-15 (Apply button present). Season explicitly stated: expected to start January 2027 and continue through the Winter/Spring term (through April/May 2027). Graduation: currently pursuing a degree with graduation between May 2027 - May 2028; for actively enrolled students. Degree level not specified in posting (Neutral). Does not state immigration or visa sponsorship terms (notes CPT consultation for international students only). No clearance-related requirements.",
   "degree": "Neutral",
   "source": "linkedin_jobs"
- },
- {
-  "company": "Apple",
-  "title": "Software Development Engineer, Test Tooling",
-  "location": "Cupertino, CA",
-  "date_added": "2026-11-16",
-  "posting_date": "2026-11-12",
-  "application_link": "https://jobs.apple.com/en-us/details/200693291-0836/software-development-engineer-test-tooling?team=SFTWR",
-  "description": "Software Development Engineer, Test Tooling (Cupertino, CA; Software and Services; role 200693291-0836; posted Nov 12, 2026). Minimum qualification: \"Currently pursuing or recently completed a Bachelor's or Master's degree in Computer Science, Computer Engineering, or a related field.\" Engineers are mentored by experienced engineers and get hands-on experience with real production systems. Weekly hours: 40. Base pay range $129,300-$194,700. Apple accepts applications to this posting on an ongoing basis. Verified live on the employer's posting Nov 16, 2026 (browser rotation). Classification note: the posting does not label itself full-time, internship, or new-grad; it is listed as an early-career full-time role on the strength of the 'currently pursuing or recently completed' degree wording, mentorship, 40-hour week, and full-time pay band.",
-  "degree": "Bachelor's or Master's",
-  "source": "browser_rotation"
  },
  {
   "company": "State Street",
