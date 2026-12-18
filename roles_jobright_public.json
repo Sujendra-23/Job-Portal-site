@@ -48,7 +48,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "b60752df57731235399276cd",
     "date_added": "2026-11-22",
     "first_discovered": "2026-11-22T21:42:20.650371+00:00"
@@ -102,7 +102,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "02486475f6c8d5e8bfd9fa9b",
     "date_added": "2026-11-22",
     "first_discovered": "2026-11-22T21:42:20.650371+00:00"
@@ -400,7 +400,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "634a0ce7d3c58393009ccb4b",
     "date_added": "2026-11-22",
     "first_discovered": "2026-11-22T21:42:20.650371+00:00"
@@ -481,7 +481,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "ae619ab260243ae03589d8ac",
     "date_added": "2026-11-22",
     "first_discovered": "2026-11-22T21:42:20.650371+00:00"
@@ -535,7 +535,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "852c7c123396f211e96f7f60",
     "date_added": "2026-11-22",
     "first_discovered": "2026-11-22T21:42:20.650371+00:00"
@@ -643,7 +643,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "a7578ec65dcb4d29921c5e77",
     "date_added": "2026-11-22",
     "first_discovered": "2026-11-22T21:42:20.650371+00:00"
@@ -724,7 +724,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "e7cfc99ba0de81aa5ef47824",
     "date_added": "2026-11-22",
     "first_discovered": "2026-11-22T21:42:20.650371+00:00"
@@ -967,7 +967,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "c2deeb2b608ebb36495fca57",
     "date_added": "2026-11-22",
     "first_discovered": "2026-11-22T21:42:20.650371+00:00"
@@ -1264,7 +1264,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "a1ff0900b07da1cae1264bc6",
     "date_added": "2026-11-22",
     "first_discovered": "2026-11-22T21:42:20.650371+00:00"
@@ -1696,7 +1696,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "76dc4e9a8685e00f4ac48a9a",
     "date_added": "2026-11-22",
     "first_discovered": "2026-11-22T21:42:20.650371+00:00"
@@ -2371,7 +2371,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "4266d8f2e9d4bb53380cbaf3",
     "date_added": "2026-11-22",
     "first_discovered": "2026-11-22T21:42:20.650371+00:00"
@@ -3866,12 +3866,12 @@
     "title": "Backend and Infra Software Engineer Graduate (Dev Infra US) - 2027 Start",
     "location": "San Jose, CA, United States",
     "work_arrangement": "On Site",
-    "source_date_label": "Dec 11",
-    "source_url": "https://jobright.ai/jobs/info/6b1bef902e69ff207dfb992e",
-    "source_id": "6b1bef902e69ff207dfb992e",
+    "source_date_label": "Dec 18",
+    "source_url": "https://jobright.ai/jobs/info/6b250df9095adb9185282e97",
+    "source_id": "6b250df9095adb9185282e97",
     "country": "US",
     "employment_type": "full-time",
-    "description": "Unverified lead from Jobright’s public GitHub list. The employer posting, degree requirements, experience, CPT/OPT/H-1B eligibility, and start-date availability have not been verified. The source lists its date as “Dec 11”; this is not a verified employer posting date. Open the Jobright source to review the listing and find the employer’s application page.",
+    "description": "Unverified lead from Jobright’s public GitHub list. The employer posting, degree requirements, experience, CPT/OPT/H-1B eligibility, and start-date availability have not been verified. The source lists its date as “Dec 18”; this is not a verified employer posting date. Open the Jobright source to review the listing and find the employer’s application page.",
     "cpt": "unknown",
     "opt": "unknown",
     "sponsorship": "unknown",
@@ -3883,7 +3883,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T01:34:21.034440+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "abc00e7310f4790731219f39",
     "date_added": "2026-11-25",
     "first_discovered": "2026-11-25T15:01:59.954730+00:00"
@@ -3910,7 +3910,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "4e03023965f67a14d69effdf",
     "date_added": "2026-11-25",
     "first_discovered": "2026-11-25T15:01:59.954730+00:00"
@@ -4180,7 +4180,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "aa68406c69591a2b66b2f427",
     "date_added": "2026-11-25",
     "first_discovered": "2026-11-25T19:25:29.562129+00:00"
@@ -4478,7 +4478,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "459a8210735b0b795be2a850",
     "date_added": "2026-11-26",
     "first_discovered": "2026-11-26T03:39:06.499445+00:00"
@@ -4640,7 +4640,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "b6ab13e743079e299685ae74",
     "date_added": "2026-11-26",
     "first_discovered": "2026-11-26T17:04:28.411862+00:00"
@@ -4667,7 +4667,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "7f67e1ffa1025feb6c1a802f",
     "date_added": "2026-11-26",
     "first_discovered": "2026-11-26T17:04:28.411862+00:00"
@@ -4974,12 +4974,12 @@
     "title": "Software Development Co-Op - Spring 2027",
     "location": "Cincinnati, OH, United States",
     "work_arrangement": "On Site",
-    "source_date_label": "Dec 08",
+    "source_date_label": "Dec 18",
     "source_url": "https://jobright.ai/jobs/info/6a7a7e3bb17cba5690367550",
     "source_id": "6a7a7e3bb17cba5690367550",
     "country": "US",
     "employment_type": "internship",
-    "description": "Unverified lead from Jobright’s public GitHub list. The employer posting, degree requirements, experience, CPT/OPT/H-1B eligibility, and start-date availability have not been verified. The source lists its date as “Dec 08”; this is not a verified employer posting date. Open the Jobright source to review the listing and find the employer’s application page.",
+    "description": "Unverified lead from Jobright’s public GitHub list. The employer posting, degree requirements, experience, CPT/OPT/H-1B eligibility, and start-date availability have not been verified. The source lists its date as “Dec 18”; this is not a verified employer posting date. Open the Jobright source to review the listing and find the employer’s application page.",
     "cpt": "unknown",
     "opt": "unknown",
     "sponsorship": "unknown",
@@ -4991,7 +4991,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-09T15:45:05.990986+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "340328daefde73f4a4e0cf4e",
     "date_added": "2026-11-27",
     "first_discovered": "2026-11-27T12:44:37.979351+00:00"
@@ -5180,7 +5180,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "bd04c8b99ffda09de587882f",
     "date_added": "2026-11-28",
     "first_discovered": "2026-11-28T17:39:03.233371+00:00"
@@ -5585,7 +5585,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "5284612df41f6005b7c1e061",
     "date_added": "2026-12-01",
     "first_discovered": "2026-12-01T15:02:32.224858+00:00"
@@ -6314,7 +6314,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "1acd4f8a6b412637b125c19e",
     "date_added": "2026-12-03",
     "first_discovered": "2026-12-03T00:53:21.755421+00:00"
@@ -6567,12 +6567,12 @@
     "title": "2027 Associate Software Engineer / Software Engineer",
     "location": "Melbourne, FL, United States",
     "work_arrangement": "On Site",
-    "source_date_label": "Dec 16",
+    "source_date_label": "Dec 17",
     "source_url": "https://jobright.ai/jobs/info/6b232324714c4b0694cf2595",
     "source_id": "6b232324714c4b0694cf2595",
     "country": "US",
     "employment_type": "full-time",
-    "description": "Unverified lead from Jobright’s public GitHub list. The employer posting, degree requirements, experience, CPT/OPT/H-1B eligibility, and start-date availability have not been verified. The source lists its date as “Dec 16”; this is not a verified employer posting date. Open the Jobright source to review the listing and find the employer’s application page.",
+    "description": "Unverified lead from Jobright’s public GitHub list. The employer posting, degree requirements, experience, CPT/OPT/H-1B eligibility, and start-date availability have not been verified. The source lists its date as “Dec 17”; this is not a verified employer posting date. Open the Jobright source to review the listing and find the employer’s application page.",
     "cpt": "unknown",
     "opt": "unknown",
     "sponsorship": "unknown",
@@ -6584,7 +6584,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "0f4fe7546451fb2d261b14e4",
     "date_added": "2026-12-03",
     "first_discovered": "2026-12-03T06:29:42.105039+00:00"
@@ -7559,7 +7559,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "90e4f0a0ef6dec345ea21b7d",
     "date_added": "2026-12-04",
     "first_discovered": "2026-12-04T22:04:04.394511+00:00"
@@ -7613,7 +7613,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "01906fda3ddc18dbe37d6857",
     "date_added": "2026-12-04",
     "first_discovered": "2026-12-04T22:04:04.394511+00:00"
@@ -7667,7 +7667,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "885c86de9b963fee88c4882b",
     "date_added": "2026-12-04",
     "first_discovered": "2026-12-04T22:04:04.394511+00:00"
@@ -8909,7 +8909,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "e53ce5eef10e9d5a92451c73",
     "date_added": "2026-12-10",
     "first_discovered": "2026-12-10T03:50:19.045423+00:00"
@@ -9071,7 +9071,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "e285f9654fbe679e704b1eb1",
     "date_added": "2026-12-10",
     "first_discovered": "2026-12-10T06:43:23.464651+00:00"
@@ -9314,7 +9314,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "cb7b5f5ff080827c6b60303d",
     "date_added": "2026-12-10",
     "first_discovered": "2026-12-10T18:47:04.303607+00:00"
@@ -9557,7 +9557,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "f9abdb02089ab84a762ec401",
     "date_added": "2026-12-11",
     "first_discovered": "2026-12-11T03:46:00.805580+00:00"
@@ -9611,7 +9611,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "96256cee90ff1b30e1fa80bb",
     "date_added": "2026-12-11",
     "first_discovered": "2026-12-11T03:46:00.805580+00:00"
@@ -9773,7 +9773,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "1bd3d962df09062c18830181",
     "date_added": "2026-12-11",
     "first_discovered": "2026-12-11T21:50:14.488977+00:00"
@@ -10016,7 +10016,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "8ba1e2cd63a41107f2ed5f50",
     "date_added": "2026-12-12",
     "first_discovered": "2026-12-12T00:51:21.343883+00:00"
@@ -10070,7 +10070,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "179ade97dfa60e99e41fd985",
     "date_added": "2026-12-12",
     "first_discovered": "2026-12-12T02:36:40.237266+00:00"
@@ -10151,7 +10151,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "f476ef2d7ab3e81851d3efc3",
     "date_added": "2026-12-12",
     "first_discovered": "2026-12-12T12:46:23.422099+00:00"
@@ -10205,7 +10205,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "3b6e223fb3c168f0f1d7ece1",
     "date_added": "2026-12-14",
     "first_discovered": "2026-12-14T19:38:58.866612+00:00"
@@ -10259,7 +10259,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "38d25a9c360a0f6e76b9e70d",
     "date_added": "2026-12-15",
     "first_discovered": "2026-12-15T00:53:49.291587+00:00"
@@ -10340,7 +10340,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "40fb4c473aa4d3740510e083",
     "date_added": "2026-12-15",
     "first_discovered": "2026-12-15T23:29:54.393876+00:00"
@@ -10394,7 +10394,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "797d8f3bf6d5a270e4396199",
     "date_added": "2026-12-15",
     "first_discovered": "2026-12-15T23:29:54.393876+00:00"
@@ -10421,7 +10421,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "2dc57abf4458d6ab640a75cc",
     "date_added": "2026-12-15",
     "first_discovered": "2026-12-15T23:29:54.393876+00:00"
@@ -10475,7 +10475,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "afd369126616c3f2b61a3eb3",
     "date_added": "2026-12-15",
     "first_discovered": "2026-12-15T23:29:54.393876+00:00"
@@ -10502,7 +10502,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "43716267241b2b16399d4382",
     "date_added": "2026-12-16",
     "first_discovered": "2026-12-16T08:10:33.223342+00:00"
@@ -10556,7 +10556,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "6414599062d49f4b688e498d",
     "date_added": "2026-12-16",
     "first_discovered": "2026-12-16T08:10:33.223342+00:00"
@@ -10610,7 +10610,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "b45dde0150754365b1fe7860",
     "date_added": "2026-12-16",
     "first_discovered": "2026-12-16T19:10:36.590771+00:00"
@@ -10664,7 +10664,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "7229be6c1c8737a25357fa00",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T00:33:52.137295+00:00"
@@ -10718,7 +10718,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "eeb236c6d1be24e98d78af84",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T00:33:52.137295+00:00"
@@ -10745,7 +10745,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "b2a9f42124f1b168dff6a6c3",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T00:33:52.137295+00:00"
@@ -10772,7 +10772,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "90f64b7780f51d96c154a8dd",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T00:33:52.137295+00:00"
@@ -10799,7 +10799,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "15fd000ff96cc4eba64ddaf7",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T01:49:19.627507+00:00"
@@ -10826,7 +10826,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "b68fe79c50110f5b5d734a84",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T07:49:14.321571+00:00"
@@ -10853,7 +10853,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "b2754eff6939f185becf99cc",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T07:49:14.321571+00:00"
@@ -10863,12 +10863,12 @@
     "title": "Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT)",
     "location": "Manhattan Beach, CA, United States",
     "work_arrangement": "On Site",
-    "source_date_label": "Dec 15",
-    "source_url": "https://jobright.ai/jobs/info/6b235e9ae1324869ae9f9c4b",
-    "source_id": "6b235e9ae1324869ae9f9c4b",
+    "source_date_label": "Dec 17",
+    "source_url": "https://jobright.ai/jobs/info/6b235e8ee1324869ae9f9c44",
+    "source_id": "6b235e8ee1324869ae9f9c44",
     "country": "US",
     "employment_type": "full-time",
-    "description": "Unverified lead from Jobright’s public GitHub list. The employer posting, degree requirements, experience, CPT/OPT/H-1B eligibility, and start-date availability have not been verified. The source lists its date as “Dec 15”; this is not a verified employer posting date. Open the Jobright source to review the listing and find the employer’s application page.",
+    "description": "Unverified lead from Jobright’s public GitHub list. The employer posting, degree requirements, experience, CPT/OPT/H-1B eligibility, and start-date availability have not been verified. The source lists its date as “Dec 17”; this is not a verified employer posting date. Open the Jobright source to review the listing and find the employer’s application page.",
     "cpt": "unknown",
     "opt": "unknown",
     "sponsorship": "unknown",
@@ -10880,7 +10880,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "119744ad1155abc3d2b19441",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T07:49:14.321571+00:00"
@@ -10934,7 +10934,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "dd786d22829d7ddb7c02ee6f",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T15:25:13.335605+00:00"
@@ -10961,7 +10961,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "4fd9b011cd4c2a76a2b6c23c",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T17:57:36.944945+00:00"
@@ -10988,7 +10988,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "e1660dbdc520df8d91517d15",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T17:57:36.944945+00:00"
@@ -11015,7 +11015,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "16b591f1534d91d69754d326",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T17:57:36.944945+00:00"
@@ -11069,7 +11069,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "285b0b2abdb3abc5c9872b1b",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T17:57:36.944945+00:00"
@@ -11096,7 +11096,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "064c612681a6ccb7a5751e9e",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T20:36:32.351672+00:00"
@@ -11123,7 +11123,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "7612bc37b61c356a6fc5c427",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T20:36:32.351672+00:00"
@@ -11150,7 +11150,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "4ba4d1c90f4dcac75bdd6b79",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T20:36:32.351672+00:00"
@@ -11177,7 +11177,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "e104349b857b0a9eb75f44e6",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T22:15:06.932963+00:00"
@@ -11204,7 +11204,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "63274a56f3d310551d6e4a8e",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T22:15:06.932963+00:00"
@@ -11231,7 +11231,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "f3dae5bfcf9517201b53a37a",
     "date_added": "2026-12-17",
     "first_discovered": "2026-12-17T22:15:06.932963+00:00"
@@ -11258,7 +11258,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "cbd4b7ec313346f29960e66d",
     "date_added": "2026-12-18",
     "first_discovered": "2026-12-18T01:34:21.034440+00:00"
@@ -11285,7 +11285,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "d58041addebcb21b99546b11",
     "date_added": "2026-12-18",
     "first_discovered": "2026-12-18T01:34:21.034440+00:00"
@@ -11312,7 +11312,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "b41b1eb662a9f74e757d7fbd",
     "date_added": "2026-12-18",
     "first_discovered": "2026-12-18T01:34:21.034440+00:00"
@@ -11339,7 +11339,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "ef3be439310733db795762ed",
     "date_added": "2026-12-18",
     "first_discovered": "2026-12-18T01:34:21.034440+00:00"
@@ -11366,7 +11366,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "070e192f29f6640d175e58e0",
     "date_added": "2026-12-18",
     "first_discovered": "2026-12-18T01:34:21.034440+00:00"
@@ -11393,7 +11393,7 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "52b17bb115dc3e4d0a7357e2",
     "date_added": "2026-12-18",
     "first_discovered": "2026-12-18T05:37:01.984196+00:00"
@@ -11420,9 +11420,36 @@
     "filter_status": "included",
     "application_link": null,
     "posting_date": null,
-    "last_checked": "2026-12-18T05:37:01.984196+00:00",
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
     "id": "8a55cc325390ef3ab6f5073a",
     "date_added": "2026-12-18",
     "first_discovered": "2026-12-18T05:37:01.984196+00:00"
+  },
+  {
+    "company": "USAA",
+    "title": "Entry-Level Full-Stack Software Engineer",
+    "location": "San Antonio, TX, United States",
+    "work_arrangement": "On Site",
+    "source_date_label": "Dec 16",
+    "source_url": "https://jobright.ai/jobs/info/6b24bf97dede5efba584d15a",
+    "source_id": "6b24bf97dede5efba584d15a",
+    "country": "US",
+    "employment_type": "full-time",
+    "description": "Unverified lead from Jobright’s public GitHub list. The employer posting, degree requirements, experience, CPT/OPT/H-1B eligibility, and start-date availability have not been verified. The source lists its date as “Dec 16”; this is not a verified employer posting date. Open the Jobright source to review the listing and find the employer’s application page.",
+    "cpt": "unknown",
+    "opt": "unknown",
+    "sponsorship": "unknown",
+    "automation_source": "jobright-public-github",
+    "source": "Jobright public GitHub list",
+    "public_dataset_url": "https://github.com/jobright-ai/2026-Software-Engineer-New-Grad",
+    "category": "Full-Time 2027",
+    "status": "unknown",
+    "filter_status": "included",
+    "application_link": null,
+    "posting_date": null,
+    "last_checked": "2026-12-18T13:00:07.913136+00:00",
+    "id": "2d3db5a325eb6a036ed81e4d",
+    "date_added": "2026-12-18",
+    "first_discovered": "2026-12-18T13:00:07.913136+00:00"
   }
 ]
